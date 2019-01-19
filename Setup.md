@@ -1,8 +1,8 @@
 # Setup (Linux)
-You need to have golang and tor installed
+You need to have golang, tor and openssl installed
 
 ```
-apt install golang-go tor
+apt install golang-go tor openssl
 ```
 
 Then clone this repository with go get
