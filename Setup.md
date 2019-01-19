@@ -8,7 +8,7 @@ apt install golang-go tor openssl
 Then clone this repository with go get
 
 ```
-go get -u github.com/lu4p/TorRAT
+go get -u github.com/lu4p/ToRat
 ```
 
 This will get the programs imported in main.go
