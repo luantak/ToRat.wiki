@@ -12,9 +12,13 @@ go get -u github.com/lu4p/TorRAT
 ```
 
 This will get the programs imported in main.go
+
 https://github.com/lu4p/ToRat_client
+
 https://github.com/lu4p/ToRat_server
+
 https://github.com/lu4p/genCert
+
 therefore go get will complain that programs cannot be imported but gets the programs anyway.
 ## Setup Tor
 Open your torrc
