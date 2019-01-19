@@ -47,6 +47,7 @@ The provided Keys are only for demonstration you will need to generate your own 
 
 ### Generate TLS certificate
 ```
+cd ~/go/src/github.com/lu4p/genCert/
 go run genCert.go --ca --ecdsa-curve P256 --host youronionadresshere.onion
 ```
 
