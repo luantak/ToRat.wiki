@@ -19,7 +19,7 @@ https://github.com/lu4p/ToRat_server
 
 https://github.com/lu4p/genCert
 
-therefore go get will complain that programs cannot be imported but gets the programs anyway.
+therefore go get will complain that only packages can be imported but gets the programs anyway.
 ## Setup Tor
 Open your torrc
 ```
