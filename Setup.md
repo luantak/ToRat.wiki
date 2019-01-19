@@ -51,7 +51,8 @@ cd ~/go/src/github.com/lu4p/genCert/
 go run genCert.go --ca --ecdsa-curve P256 --host youronionadresshere.onion
 cp *.pem ~/go/src/github.com/lu4p/ToRat_server
 ```
-Then you need to change the cert in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
+This will result in key.pem and cert.pem.
+Then you need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
 
 ### Generate Rsa Keypair
 ```
