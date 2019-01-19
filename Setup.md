@@ -60,11 +60,11 @@ openssl genpkey -algorithm RSA -out private_key.pem -pkeyopt rsa_keygen_bits:409
 openssl rsa -pubout -in private_key.pem -out public_key.pem
 ```
 
-This wil result in two files key.pem an cert.pem you need to replace the provided keys with the newly generated ones.
+This wil result in two files private_key.pem and public_key.pem you need to replace the provided keys with the newly generated ones.
 
-The PrivateKey belongs in ```~/go/src/github.com/lu4p/TorRat_server/crypto/key.go```
+The PrivateKey belongs in ```~/go/src/github.com/lu4p/ToRat_server/crypto/key.go```
 
-The PublicKey belongs in ```~/go/src/github.com/lu4p/TorRat_client/crypto/key.go```
+The PublicKey belongs in ```~/go/src/github.com/lu4p/ToRat_client/crypto/key.go```
 
 ## Build the Server 
 To build the Server run
