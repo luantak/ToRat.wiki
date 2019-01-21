@@ -32,7 +32,9 @@ HiddenServiceVersion 3
 HiddenServicePort 1337 127.0.0.1:1337
 ```
 To start the Hidden Service tor needs to be restarted
-```sudo service tor restart```
+```
+sudo service tor restart
+```
 Now your Hidden Service is up and running
 You will find your hostname in /var/lib/tor/torrat/
 
@@ -41,7 +43,7 @@ sudo cat /var/lib/tor/torrat/hostname
 ```
 
 ## Generate and Setup cryptographic keys
-TorRAT uses a tls certificate to encrypt transport and a Rsa Keypair to save files encrypted to the clients disk.
+ToRAT uses a TLS certificate to encrypt transport and a RSA Keypair to save files encrypted to the clients disk.
 The provided Keys are only for demonstration you will need to generate your own keys.
 
 ### Generate TLS certificate
