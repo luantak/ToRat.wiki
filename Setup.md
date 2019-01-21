@@ -23,8 +23,7 @@ therefore go get will complain that only packages can be imported but gets the p
 ## Setup Tor
 Open your torrc
 ```
-cd /etc/tor
-sudo nano torrc
+sudo nano /etc/tor/torrc
 ```
 Append the following to the end of your torrc
 ```
@@ -69,12 +68,13 @@ The PublicKey belongs in ```~/go/src/github.com/lu4p/ToRat_client/crypto/key.go`
 ## Build the Server 
 To build the Server run
 ```
+cd ~/go/src/github.com/lu4p/ToRat_server
 go build
 ```
-in the ```ToRAT_server``` directory
 
 ## Build Client for Windows
-You can build the client on Linux by executing the following in the ```ToRAT_client``` directory.
+You can build the client on Linux by executing the following
 ```
+cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=windows GOARCH=amd64 go build ldflags "-s -w -H windowsgui"
 ```
