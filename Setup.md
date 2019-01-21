@@ -44,7 +44,6 @@ sudo cat /var/lib/tor/torrat/hostname
 
 ## Generate and Setup cryptographic keys
 ToRAT uses a TLS certificate to encrypt transport and a RSA Keypair to save files encrypted to the clients disk.
-The provided Keys are only for demonstration you will need to generate your own keys.
 
 ### Generate TLS certificate
 ```
