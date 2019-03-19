@@ -30,7 +30,7 @@ Append the following to the end of your torrc
 ```
 HiddenServiceDir /var/lib/tor/torrat/
 HiddenServiceVersion 3
-HiddenServicePort 1337 127.0.0.1:1337
+HiddenServicePort 1337 127.0.0.1:1338
 ```
 To start the Hidden Service tor needs to be restarted
 ```
@@ -67,5 +67,5 @@ go build
 You can build the client on Linux by executing the following
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
-env GOOS=windows GOARCH=amd64 go build ldflags "-s -w -H windowsgui"
+env GOOS=windows GOARCH=amd64 go build --ldflags "-s -w -H windowsgui"
 ```
