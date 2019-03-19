@@ -64,8 +64,9 @@ go build
 ```
 
 ## Build Client for Windows
-You can build the client on Linux by executing the following
+You can build the client on Linux by executing the following, it may also be useful to remove all log calls.
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=windows GOARCH=amd64 go build --ldflags "-s -w -H windowsgui"
 ```
+For testing the -H windowsgui flag can be omitted.
