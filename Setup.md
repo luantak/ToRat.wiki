@@ -1,4 +1,3 @@
-Is not up to date
 # Setup (Linux)
 You need to have golang and tor installed
 
