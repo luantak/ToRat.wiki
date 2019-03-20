@@ -84,9 +84,15 @@ go build -ldflags "-s -w"
 This will build the client with embedded Tor.
 
 ## Build Client for Mac OS
-On Linux run
+Prerequisites:
+    Normal build tools (e.g. Xcode command line tools)
+    Libtool (e.g. brew install libtool)
+    Autoconf and Automake (e.g. brew install automake)
+    autopoint (can be found in gettext, e.g. brew install gettext)
+        Note, by default this is assumed to be at /usr/local/opt/gettext/bin. Use -autopoint-path to change it.
+
+Then run on MacOS
 ```
-sudo apt install build-essential libtool autopoint -y
 go get -u github.com/cretz/tor-static
 cd ~/go/src/github.com/cretz/tor-static
 go run build.go build-all
