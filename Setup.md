@@ -82,3 +82,15 @@ cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
 This will build the client with embedded Tor.
+
+## Build Client for Mac OS
+On Linux run
+```
+sudo apt install build-essential libtool autopoint -y
+go get -u github.com/cretz/tor-static
+cd ~/go/src/github.com/cretz/tor-static
+go run build.go build-all
+cd ~/go/src/github.com/lu4p/ToRat_client
+env GOOS=darwin GOARCH=amd64 go build -ldflags "-s -w"
+```
+
