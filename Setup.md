@@ -85,11 +85,12 @@ This will build the client with embedded Tor.
 
 ## Client for Mac OS
 Prerequisites:
-    Normal build tools (e.g. Xcode command line tools)
-    Libtool (e.g. brew install libtool)
-    Autoconf and Automake (e.g. brew install automake)
-    autopoint (can be found in gettext, e.g. brew install gettext)
-        Note, by default this is assumed to be at /usr/local/opt/gettext/bin. Use -autopoint-path to change it.
+
+- Normal build tools (e.g. Xcode command line tools)
+- Libtool (e.g. brew install libtool)
+- Autoconf and Automake (e.g. brew install automake)
+- autopoint (can be found in gettext, e.g. brew install gettext)
+    - Note, by default this is assumed to be at /usr/local/opt/gettext/bin. Use -autopoint-path to change it.
 
 Then run on MacOS
 ```
