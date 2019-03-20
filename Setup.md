@@ -54,15 +54,15 @@ cat cert.pem
 ```
 This will result in key.pem and cert.pem.
 Then you need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
-
-## Build the Server 
+# Build
+## Server 
 To build the Server run
 ```
 cd ~/go/src/github.com/lu4p/ToRat_server
 go build
 ```
 
-## Build Client for Windows
+## Client for Windows
 You can build the client on Linux by executing the following, it may also be useful to remove all log calls.
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
@@ -70,7 +70,7 @@ env GOOS=windows GOARCH=amd64 go build --ldflags "-s -w -H windowsgui"
 ```
 For testing the -H windowsgui flag can be omitted.
 
-## Build Client for Linux
+## Client for Linux
 
 On Linux run
 ```
@@ -83,7 +83,7 @@ go build -ldflags "-s -w"
 ```
 This will build the client with embedded Tor.
 
-## Build Client for Mac OS
+## Client for Mac OS
 Prerequisites:
     Normal build tools (e.g. Xcode command line tools)
     Libtool (e.g. brew install libtool)
