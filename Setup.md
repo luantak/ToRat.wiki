@@ -2,7 +2,7 @@
 You need to have golang and tor installed
 
 ```
-apt install golang-go tor
+sudo apt install golang-go tor -y
 ```
 
 Then clone this repository with go get
@@ -69,3 +69,16 @@ cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=windows GOARCH=amd64 go build --ldflags "-s -w -H windowsgui"
 ```
 For testing the -H windowsgui flag can be omitted.
+
+## Build Client for Linux
+
+On Linux run
+```
+sudo apt install build-essential libtool autopoint -y
+go get -u github.com/cretz/tor-static
+go run build.go build-all
+cd ~/go/src/github.com/cretz/tor-static
+cd ~/go/src/github.com/lu4p/ToRat_client
+go build -ldflags "-s -w"
+```
+This will build the client with embedded Tor.
