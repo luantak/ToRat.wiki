@@ -93,4 +93,4 @@ go run build.go build-all
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=darwin GOARCH=amd64 go build -ldflags "-s -w"
 ```
-
+This will build the client with embedded Tor.
