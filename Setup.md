@@ -11,7 +11,7 @@ Then clone this repository with go get
 go get -u github.com/lu4p/ToRat
 ```
 
-This will get the programs imported in main.go
+This will get the programs imported in ToRat/main.go. Which are:
 
 https://github.com/lu4p/ToRat_client
 
@@ -19,27 +19,24 @@ https://github.com/lu4p/ToRat_server
 
 https://github.com/lu4p/genCert
 
-therefore go get will complain that only packages can be imported but gets the programs anyway.
 ## Setup Tor
-Open your torrc
+Configure the Hidden Service
 ```
-sudo nano /etc/tor/torrc
-```
-Append the following to the end of your torrc
-```
-HiddenServiceDir /var/lib/tor/torrat/
+sudo tee -a /etc/tor/torrc <<EOF
+HiddenServiceDir /var/lib/tor/torat/
 HiddenServiceVersion 3
 HiddenServicePort 1337 127.0.0.1:1338
+EOF
 ```
-To start the Hidden Service tor needs to be restarted
+To enable the Hidden Service tor needs to be restarted.
 ```
-sudo service tor restart
+sudo systemctl restart tor
 ```
-Now your Hidden Service is up and running
-You will find your hostname in /var/lib/tor/torrat/
+Now your Hidden Service is up and running.
+You will find the generated hostname in /var/lib/tor/torat/
 
 ```
-sudo cat /var/lib/tor/torrat/hostname
+sudo cat /var/lib/tor/torat/hostname
 ```
 
 ## Generate and Setup cryptographic keys
@@ -53,7 +50,7 @@ cp *.pem ~/go/src/github.com/lu4p/ToRat_server
 cat cert.pem
 ```
 This will result in key.pem and cert.pem.
-Then you need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
+You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
 
 # Building
 ## Server 
@@ -69,7 +66,7 @@ You can build the client on Linux by executing the following, it may also be use
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=windows GOARCH=amd64 go build --ldflags "-s -w -H windowsgui"
 ```
-For testing the -H windowsgui flag can be omitted.
+For testing the -H windowsgui flag should be omitted.
 
 ## Client for Linux
 
