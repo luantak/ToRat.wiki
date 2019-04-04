@@ -74,17 +74,17 @@ To embed tor in the binary it is required to build tor statically this will take
 set PATH=C:\msys64\usr\bin;%PATH%
 set MSYSTEM=MINGW64
 bash -lc "pacman -Sy --noconfirm --needed base-devel mingw-w64-i686-toolchain mingw-w64-x86_64-toolchain git mingw-w64-i686-cmake mingw-w64-x86_64-cmake"
-cd %SystemDrive%%HOMEPATH%\go\src\github.com\cretz\
+cd %HOMEPATH%\go\src\github.com\cretz\
 git clone github.com/cretz/tor-static --recursive
-bash -lc "export PATH=/mingw64/bin:$PATH && cd ./go/src/github.com/cretz/tor-static && /c/go/bin/go run build.go build-all"
+bash -lc "export PATH=/mingw64/bin:$PATH && cd c/Users/Your_USERNAME_HERE/go/src/github.com/cretz/tor-static && /c/go/bin/go run build.go build-all"
 ```
-
+IMPORTANT: change the username to your current username in the last command
 ### Test the static tor Build
 ```
 set PATH=C:\msys64\mingw64\bin;%PATH%
 set MSYSTEM=MINGW64
 go get -u github.com/cretz/bine/tor
-cd c:\gopath\src\github.com\cretz\tor-static
+cd %HOMEPATH%\go\src\github.com\cretz\tor-static
 go test -v build_test.go -tor.verbose
 ```
 
@@ -92,10 +92,10 @@ go test -v build_test.go -tor.verbose
 ```
 set PATH=C:\msys64\usr\bin;%PATH%
 set MSYSTEM=MINGW64
-cd ~/go/src/github.com/lu4p/ToRat_client
+cd  %HOMEPATH%\go\src\github.com\lu4p\ToRat_client
 go build --ldflags "-s -w -H windowsgui"
 ```
-
+This will build the client with embedded Tor.
 For testing the -H windowsgui flag should be omitted.
 
 ## Client for Linux
