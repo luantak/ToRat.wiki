@@ -138,15 +138,15 @@ Guide is on Linux but cross-compiling can be achieved on other Operating Systems
 ### Client for Linux
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
-env GOOS=linux GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
+env GOOS=linux go build -ldflags "-s -w" -tags "notor"
 ```
 ### Client for Windows
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
-env GOOS=windows GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
+env GOOS=windows go build -ldflags "-s -w" -tags "notor"
 ```
 ### Client for MacOS
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
-env GOOS=darwin GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
+env GOOS=darwin go build -ldflags "-s -w" -tags "notor"
 ```
