@@ -126,7 +126,7 @@ go build -ldflags "-s -w"
 
 ### Client for Mac OS
 **On Mac OS.**
-Prerequisites:
+#### Prerequisites
 
 - Normal build tools (e.g. Xcode command line tools)
 - Libtool (e.g. brew install libtool)
@@ -134,7 +134,7 @@ Prerequisites:
 - autopoint (can be found in gettext, e.g. brew install gettext)
     - Note, by default this is assumed to be at /usr/local/opt/gettext/bin. Use -autopoint-path to change it.
 
-Then run:
+#### Build
 ```
 go get -u github.com/cretz/tor-static
 cd ~/go/src/github.com/cretz/tor-static
