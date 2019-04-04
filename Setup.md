@@ -62,9 +62,9 @@ go build
 
 ## Client for Windows
 ### Prerequesites
-Download and install git https://git-scm.com/download/win
-Download and install golang https://golang.org/dl/
-Download and install the latest MSYS2 64-bit http://www.msys2.org/
+- Download and install git https://git-scm.com/download/win
+- Download and install golang https://golang.org/dl/
+- Download and install the latest MSYS2 64-bit http://www.msys2.org/
 
 You can build the client on Windows by executing the following, it may also be useful to remove all log calls.
 
