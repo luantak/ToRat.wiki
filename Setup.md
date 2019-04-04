@@ -1,5 +1,6 @@
 # Setup
 **Use Linux.**
+
 You need to have golang and tor installed
 
 ```
