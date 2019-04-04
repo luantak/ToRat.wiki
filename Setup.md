@@ -103,7 +103,8 @@ For testing the -H windowsgui flag should be omitted.
 On Linux run
 ```
 sudo apt install build-essential libtool autopoint -y
-go get -u github.com/cretz/tor-static
+cd ~/go/src/github.com/cretz/
+git clone github.com/cretz/tor-static --recursive
 cd ~/go/src/github.com/cretz/tor-static
 go run build.go build-all
 cd ~/go/src/github.com/lu4p/ToRat_client
