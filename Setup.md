@@ -133,7 +133,7 @@ go run build.go build-all
 cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
-## Build Client without Tor
+## Client without Tor
 Guide is on Linux but cross-compiling can be achieved on other Operating Systems.
 ### Client for Linux
 ```
