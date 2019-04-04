@@ -61,7 +61,7 @@ go build
 ```
 
 ## Client with embedded Tor
-### Windows
+### Client for Windows
 On Windows:
 #### Prerequesites
 - Download and install git https://git-scm.com/download/win
@@ -99,7 +99,7 @@ go build --ldflags "-s -w -H windowsgui"
 ```
 For testing the -H windowsgui flag should be omitted.
 
-### Linux
+### Client for Linux
 
 On Linux run
 ```
@@ -112,7 +112,7 @@ cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
 
-### Mac OS
+### Client for Mac OS
 Prerequisites:
 
 - Normal build tools (e.g. Xcode command line tools)
