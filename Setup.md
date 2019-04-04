@@ -48,6 +48,7 @@ sudo cat /var/lib/tor/torat/hostname
 ToRAT uses a TLS certificate to encrypt transport and a RSA Keypair to encrypt files saved on the clients disk.
 
 ### Generate TLS certificate
+**On Linux.**
 ```
 cd ~/go/src/github.com/lu4p/genCert/
 go run genCert.go --ca --host youronionadresshere.onion
