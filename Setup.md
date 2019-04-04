@@ -24,6 +24,7 @@ https://github.com/lu4p/genCert
 
 ## Setup Tor
 **On Linux.**
+
 Configure the Hidden Service
 ```
 sudo tee -a /etc/tor/torrc <<EOF
@@ -59,6 +60,7 @@ You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p
 # Building
 ## Server 
 **On Linux.**
+
 To build the Server run
 ```
 cd ~/go/src/github.com/lu4p/ToRat_server
