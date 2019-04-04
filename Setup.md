@@ -134,7 +134,7 @@ Prerequisites:
 - autopoint (can be found in gettext, e.g. brew install gettext)
     - Note, by default this is assumed to be at /usr/local/opt/gettext/bin. Use -autopoint-path to change it.
 
-Then run on MacOS
+Then run:
 ```
 go get -u github.com/cretz/tor-static
 cd ~/go/src/github.com/cretz/tor-static
