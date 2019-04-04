@@ -62,6 +62,7 @@ go build
 
 ## Client with embedded Tor
 ### Windows
+On Windows:
 #### Prerequesites
 - Download and install git https://git-scm.com/download/win
 - Download and install golang https://golang.org/dl/
@@ -129,18 +130,18 @@ cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
 ## Build Client without Tor
-**On Linux Run**
-### For Linux
+Guide is on Linux you will figure out how to do this on other OS.
+### Client for Linux
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=linux GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
 ```
-### For Windows
+### Client for Windows
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=windows GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
 ```
-### For MacOS
+### Client for MacOS
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=darwin GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
