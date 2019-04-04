@@ -1,4 +1,4 @@
-# Setup (Linux)
+# Setup (Hackers use Linux)
 You need to have golang and tor installed
 
 ```
@@ -134,7 +134,7 @@ cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
 ## Client without Tor
-Guide is on Linux but cross-compiling can be achieved on other Operating Systems.
+**On Linux Run:**
 ### Client for Linux
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
