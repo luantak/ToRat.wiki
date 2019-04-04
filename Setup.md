@@ -1,4 +1,5 @@
 # Setup
+## Prerequisites
 **Use Linux.**
 
 You need to have golang and tor installed
@@ -22,7 +23,7 @@ https://github.com/lu4p/ToRat_server
 https://github.com/lu4p/genCert
 
 ## Setup Tor
-Use Linux.
+**Use Linux.**
 Configure the Hidden Service
 ```
 sudo tee -a /etc/tor/torrc <<EOF
@@ -56,8 +57,8 @@ This will result in key.pem and cert.pem.
 You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
 
 # Building
-Use Linux.
 ## Server 
+**Use Linux.**
 To build the Server run
 ```
 cd ~/go/src/github.com/lu4p/ToRat_server
@@ -66,7 +67,7 @@ go build
 
 ## Client with embedded Tor
 ### Client for Windows
-Use Windows.
+**Use Windows.**
 #### Prerequesites
 - Download and install git https://git-scm.com/download/win
 - Download and install golang https://golang.org/dl/
@@ -107,7 +108,7 @@ For testing the -H windowsgui flag should be omitted.
 
 ### Client for Linux
 
-Use Linux.
+**Use Linux.**
 ```
 sudo apt install build-essential libtool autopoint -y
 cd ~/go/src/github.com/cretz/
@@ -121,7 +122,7 @@ go build -ldflags "-s -w"
 ***
 
 ### Client for Mac OS
-Use Mac OS.
+**Use Mac OS.**
 Prerequisites:
 
 - Normal build tools (e.g. Xcode command line tools)
@@ -139,7 +140,7 @@ cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
 ## Client without Tor
-Use Linux.
+**Use Linux.**
 ### Client for Linux
 ```
 cd ~/go/src/github.com/lu4p/ToRat_client
