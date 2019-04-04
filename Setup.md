@@ -99,6 +99,8 @@ go build --ldflags "-s -w -H windowsgui"
 ```
 For testing the -H windowsgui flag should be omitted.
 
+***
+
 ### Client for Linux
 
 On Linux run
@@ -111,6 +113,8 @@ go run build.go build-all
 cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
+
+***
 
 ### Client for Mac OS
 Prerequisites:
