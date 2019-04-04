@@ -60,15 +60,16 @@ cd ~/go/src/github.com/lu4p/ToRat_server
 go build
 ```
 
-## Client for Windows
-### Prerequesites
+## Client with embedded Tor
+### Windows
+#### Prerequesites
 - Download and install git https://git-scm.com/download/win
 - Download and install golang https://golang.org/dl/
 - Download and install the latest MSYS2 64-bit http://www.msys2.org/
 
 You can build the client on Windows by executing the following, it may also be useful to remove all log calls.
 
-### Build tor statically
+#### Build tor statically
 To embed tor in the binary it is required to build tor statically this will take a while but is only required once.
 ```
 set PATH=C:\msys64\usr\bin;%PATH%
@@ -79,7 +80,7 @@ git clone github.com/cretz/tor-static --recursive
 bash -lc "export PATH=/mingw64/bin:$PATH && cd c/Users/Your_USERNAME_HERE/go/src/github.com/cretz/tor-static && /c/go/bin/go run build.go build-all"
 ```
 IMPORTANT: change the username to your current username in the last command
-### Test the static tor Build
+#### Test the static tor Build
 ```
 set PATH=C:\msys64\mingw64\bin;%PATH%
 set MSYSTEM=MINGW64
@@ -88,17 +89,16 @@ cd %HOMEPATH%\go\src\github.com\cretz\tor-static
 go test -v build_test.go -tor.verbose
 ```
 
-### Build client
+#### Build client
 ```
 set PATH=C:\msys64\usr\bin;%PATH%
 set MSYSTEM=MINGW64
 cd  %HOMEPATH%\go\src\github.com\lu4p\ToRat_client
 go build --ldflags "-s -w -H windowsgui"
 ```
-This will build the client with embedded Tor.
 For testing the -H windowsgui flag should be omitted.
 
-## Client for Linux
+### Linux
 
 On Linux run
 ```
@@ -110,9 +110,8 @@ go run build.go build-all
 cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
-This will build the client with embedded Tor.
 
-## Client for Mac OS
+### Mac OS
 Prerequisites:
 
 - Normal build tools (e.g. Xcode command line tools)
@@ -129,4 +128,20 @@ go run build.go build-all
 cd ~/go/src/github.com/lu4p/ToRat_client
 go build -ldflags "-s -w"
 ```
-This will build the client with embedded Tor.
+## Build Client without Tor
+**On Linux Run**
+### For Linux
+```
+cd ~/go/src/github.com/lu4p/ToRat_client
+env GOOS=linux GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
+```
+### For Windows
+```
+cd ~/go/src/github.com/lu4p/ToRat_client
+env GOOS=windows GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
+```
+### For MacOS
+```
+cd ~/go/src/github.com/lu4p/ToRat_client
+env GOOS=darwin GOARCH=amd64 go build -ldflags "-s -w" -tags "notor"
+```
