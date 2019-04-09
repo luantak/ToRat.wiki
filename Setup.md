@@ -56,7 +56,7 @@ cp *.pem ~/go/src/github.com/lu4p/ToRat_server
 cat cert.pem
 ```
 This will result in key.pem and cert.pem.
-You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/netclient.go``` to the content of cert.pem.
+You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/conf.go``` to the content of cert.pem.
 
 # Building
 ## Server 
