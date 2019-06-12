@@ -3,9 +3,9 @@
 
 You need to have golang installed
 
-´´´
+```
 sudo apt install golang-go
-´´´
+```
 
 Then clone this repo via go get
 ```
@@ -13,10 +13,10 @@ go get -u github.com/lu4p/ToRat
 ```
 
 Then run the Setup Script
-´´´
+```
 cd ~go/src/github.com/lu4p/ToRat
 ./setup.sh
-´´´
+```
 
 This will get and setup the following packages for you.
 https://github.com/lu4p/ToRat_client
