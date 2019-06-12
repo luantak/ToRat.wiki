@@ -1,4 +1,3 @@
-## Run Setup script
 **On Linux.**
 
 You need to have golang installed
