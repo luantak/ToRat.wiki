@@ -25,7 +25,7 @@ https://github.com/lu4p/ToRat_server
 
 https://github.com/lu4p/genCert
 
-Furthermore it will install tor setup a hidden service and generate a TLS Certificate
+Furthermore it will install tor and setup a hidden service and generate a TLS Certificate
 
 # Building
 ## Server 
