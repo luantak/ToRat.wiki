@@ -6,7 +6,7 @@ You need to have golang installed
 sudo apt install golang-go
 ```
 
-Then clone this repo via go get
+Clone this repo via go get
 ```
 go get -u github.com/lu4p/ToRat
 ```
