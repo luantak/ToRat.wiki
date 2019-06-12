@@ -1,62 +1,30 @@
-# Setup
-## Prerequisites
+## Run Setup script
 **On Linux.**
 
-You need to have golang and tor installed
+You need to have golang installed
 
-```
-sudo apt install golang-go tor -y
-```
+´´´
+sudo apt install golang-go
+´´´
 
-Then clone this repository with go get
-
+Then clone this repo via go get
 ```
 go get -u github.com/lu4p/ToRat
 ```
 
-This will get the programs imported in ToRat/main.go. Which are:
+Then run the Setup Script
+´´´
+cd ~go/src/github.com/lu4p/ToRat
+./setup.sh
+´´´
 
+This will get and setup the following packages for you.
 https://github.com/lu4p/ToRat_client
 
 https://github.com/lu4p/ToRat_server
 
 https://github.com/lu4p/genCert
 
-## Setup Tor
-**On Linux.**
-
-Configure the Hidden Service
-```
-sudo tee -a /etc/tor/torrc <<EOF
-HiddenServiceDir /var/lib/tor/torat/
-HiddenServiceVersion 3
-HiddenServicePort 1337 127.0.0.1:1338
-EOF
-```
-To enable the Hidden Service tor needs to be restarted.
-```
-sudo systemctl restart tor
-```
-Now your Hidden Service is up and running.
-You will find the generated hostname in /var/lib/tor/torat/
-
-```
-sudo cat /var/lib/tor/torat/hostname
-```
-
-## Generate and Setup cryptographic keys
-ToRAT uses a TLS certificate to encrypt transport and a RSA Keypair to encrypt files saved on the clients disk.
-
-### Generate TLS certificate
-**On Linux.**
-```
-cd ~/go/src/github.com/lu4p/genCert/
-go run genCert.go --ca --host youronionadresshere.onion
-cp *.pem ~/go/src/github.com/lu4p/ToRat_server
-cat cert.pem
-```
-This will result in key.pem and cert.pem.
-You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/conf.go``` to the content of cert.pem.
 
 # Building
 ## Server 
@@ -159,3 +127,40 @@ env GOOS=windows go build -ldflags "-s -w" -tags "notor"
 cd ~/go/src/github.com/lu4p/ToRat_client
 env GOOS=darwin go build -ldflags "-s -w" -tags "notor"
 ```
+***
+# OLD before setup script
+## Setup Tor
+**On Linux.**
+
+Configure the Hidden Service
+```
+sudo tee -a /etc/tor/torrc <<EOF
+HiddenServiceDir /var/lib/tor/torat/
+HiddenServiceVersion 3
+HiddenServicePort 1337 127.0.0.1:1338
+EOF
+```
+To enable the Hidden Service tor needs to be restarted.
+```
+sudo systemctl restart tor
+```
+Now your Hidden Service is up and running.
+You will find the generated hostname in /var/lib/tor/torat/
+
+```
+sudo cat /var/lib/tor/torat/hostname
+```
+
+## Generate and Setup cryptographic keys
+ToRAT uses a TLS certificate to encrypt transport and a RSA Keypair to encrypt files saved on the clients disk.
+
+### Generate TLS certificate
+**On Linux.**
+```
+cd ~/go/src/github.com/lu4p/genCert/
+go run genCert.go --ca --host youronionadresshere.onion
+cp *.pem ~/go/src/github.com/lu4p/ToRat_server
+cat cert.pem
+```
+This will result in key.pem and cert.pem.
+You need to change the cert in the serverCert var in ```~/go/src/github.com/lu4p/ToRat_client/client/conf.go``` to the content of cert.pem.
