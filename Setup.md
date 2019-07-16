@@ -13,7 +13,7 @@ go get -u github.com/lu4p/ToRat
 
 Then run the Setup Script
 ```
-cd ~go/src/github.com/lu4p/ToRat
+cd ~/go/src/github.com/lu4p/ToRat
 ./setup.sh
 ```
 
