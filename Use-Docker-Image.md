@@ -21,13 +21,19 @@ Clone this repo
 `git clone https://github.com/lu4p/ToRat.git`
 
 Change Directory to ToRat
-`cd ./ToRat`
+```
+cd ./ToRat
+```
 
 Build the Docker Container this will pull the https://hub.docker.com/r/lu4p/torat-pre image (rather big 1.51 GB in size because cross compilation for windows is needed)
-`sudo docker build . -t torat`
+```
+sudo docker build . -t torat
+```
 
 Run the container will drop directly into ToRat Server shell the -v flag copies the binaries to the host file system
-`sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat`
+```
+sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
+```
 
 Contents of `ToRat/dist` after docker run 
 ```
