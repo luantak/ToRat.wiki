@@ -1,3 +1,12 @@
+# Prerequisites
+Install Docker 
+- ubuntu https://docs.docker.com/install/linux/docker-ce/ubuntu/
+- debian https://docs.docker.com/install/linux/docker-ce/debian/
+- fedora https://docs.docker.com/install/linux/docker-ce/fedora/
+- centos https://docs.docker.com/install/linux/docker-ce/centos/
+- arch `sudo pacman -s docker`
+
+
 ## TL;DR
 ```
 git clone https://github.com/lu4p/ToRat.git
