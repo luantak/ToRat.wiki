@@ -30,6 +30,7 @@ Run the container will drop directly into ToRat Server shell the -v flag copies 
 `sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat`
 
 Contents of ToRat/dist after docker run 
+```
 find ./dist
 ./dist/
 ./dist/dist
@@ -41,6 +42,7 @@ find ./dist
 ./dist/dist/server/banner.txt
 ./dist/dist/server/cert.pem
 ./dist/dist/server/ToRat_server
+```
 
 
 
