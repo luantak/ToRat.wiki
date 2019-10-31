@@ -29,7 +29,7 @@ Build the Docker Container this will pull the https://hub.docker.com/r/lu4p/tora
 Run the container will drop directly into ToRat Server shell the -v flag copies the binaries to the host file system
 `sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat`
 
-Contents of ToRat/dist after docker run 
+Contents of `ToRat/dist` after docker run 
 ```
 find ./dist
 ./dist/
