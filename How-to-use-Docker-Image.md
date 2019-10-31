@@ -46,8 +46,8 @@ find ./dist
 ./dist/
 ./dist/dist
 ./dist/dist/client
-./dist/dist/client/ToRat_client_linux
-./dist/dist/client/ToRat_client-windows-4.0-amd64.exe
+./dist/dist/client/ToRat_client_linux # The linux client 
+./dist/dist/client/ToRat_client-windows-4.0-amd64.exe # The windows client 
 ./dist/dist/server
 ./dist/dist/server/key.pem
 ./dist/dist/server/banner.txt
