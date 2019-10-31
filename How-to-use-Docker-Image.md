@@ -42,7 +42,7 @@ sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 
 Contents of `ToRat/dist` after docker run 
 ```
-find ./dist
+$ find ./dist
 ./dist/
 ./dist/dist
 ./dist/dist/client
