@@ -35,7 +35,8 @@ sudo docker build . -t torat
 
 4. Run the container 
 - will drop directly into ToRat Server shell
-- the -v flag copies the compiled binaries to the host file system to connect a machine to the server shell just run one of the client binaries on another system
+- the -v flag copies the compiled binaries to the host file system 
+- to connect a machine to the server shell just run one of the client binaries on another system
 ```
 sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 ```
