@@ -1,5 +1,5 @@
 # Prerequisites
-1. Install Docker 
+1. Install Docker on Linux
      - ubuntu https://docs.docker.com/install/linux/docker-ce/ubuntu/
      - debian https://docs.docker.com/install/linux/docker-ce/debian/
      - fedora https://docs.docker.com/install/linux/docker-ce/fedora/
