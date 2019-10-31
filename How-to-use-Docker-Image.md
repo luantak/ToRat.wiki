@@ -49,10 +49,10 @@ find ./dist
 ./dist/dist/client/ToRat_client_linux                   # linux client binary
 ./dist/dist/client/ToRat_client-windows-4.0-amd64.exe   # windows client binary
 ./dist/dist/server
-./dist/dist/server/key.pem
-./dist/dist/server/banner.txt
-./dist/dist/server/cert.pem
-./dist/dist/server/ToRat_server
+./dist/dist/server/key.pem                              # tls private-key
+./dist/dist/server/banner.txt                           # banner
+./dist/dist/server/cert.pem                             # tls cert
+./dist/dist/server/ToRat_server                         # linux server binary
 ```
 
 
