@@ -1,10 +1,12 @@
-TL;DR
+## TL;DR
 ```
 git clone https://github.com/lu4p/ToRat.git
 cd ./ToRat
 sudo docker build . -t torat
 sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 ```
+
+***
 
 Clone this repo
 `git clone https://github.com/lu4p/ToRat.git`
