@@ -27,8 +27,10 @@ git clone https://github.com/lu4p/ToRat.git
 cd ./ToRat
 ```
 
-3. Build the Docker Container 
+3. Build the Docker Container own 
+- you need to build a part of the container yourself to get a own onion address and certificate all prerequisites are met by the prebuilt torat-pre image in other to make quick build times possible
 - This will pull the https://hub.docker.com/r/lu4p/torat-pre image (rather big 1.51 GB in size because cross compilation for windows is needed)
+
 ```
 sudo docker build . -t torat
 ```
