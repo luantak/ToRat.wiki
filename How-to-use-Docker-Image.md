@@ -1,10 +1,10 @@
 # Prerequisites
 1. Install Docker 
-- ubuntu https://docs.docker.com/install/linux/docker-ce/ubuntu/
-- debian https://docs.docker.com/install/linux/docker-ce/debian/
-- fedora https://docs.docker.com/install/linux/docker-ce/fedora/
-- centos https://docs.docker.com/install/linux/docker-ce/centos/
-- arch `sudo pacman -s docker`
+     - ubuntu https://docs.docker.com/install/linux/docker-ce/ubuntu/
+     - debian https://docs.docker.com/install/linux/docker-ce/debian/
+     - fedora https://docs.docker.com/install/linux/docker-ce/fedora/
+     - centos https://docs.docker.com/install/linux/docker-ce/centos/
+     - arch `sudo pacman -s docker`
 
 
 ## TL;DR
