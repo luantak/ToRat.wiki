@@ -1,3 +1,11 @@
+## TL;DR
+```
+git clone https://github.com/lu4p/ToRat.git
+cd ./ToRat
+sudo docker build . -t torat
+sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
+```
+
 # Prerequisites
 1. Install Docker on Linux
      - ubuntu https://docs.docker.com/install/linux/docker-ce/ubuntu/
@@ -6,14 +14,7 @@
      - centos https://docs.docker.com/install/linux/docker-ce/centos/
      - arch `sudo pacman -s docker`
 
-
-## TL;DR
-```
-git clone https://github.com/lu4p/ToRat.git
-cd ./ToRat
-sudo docker build . -t torat
-sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
-```
+# Install
 
 ***
 
