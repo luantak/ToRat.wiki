@@ -16,8 +16,6 @@ sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 
 # Install
 
-***
-
 1. Clone this repo via git
 ```
 git clone https://github.com/lu4p/ToRat.git
