@@ -43,8 +43,7 @@ sudo docker build . -t torat
 sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 ```
 
-5. Run Client
-In another shell run the client.
+5. In another shell run the client.
 ```
 chmod $USER dist/ -R
 cd dist/client/
