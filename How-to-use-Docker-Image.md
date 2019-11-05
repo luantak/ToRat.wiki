@@ -51,6 +51,7 @@ cd dist/client/
 ```
 
 6. See the client connect
+
 In your Server shell you should now see something like `[+] New Client H9H2FHFuvUs9Jz8U connected!`
 You can now select this client by running `select` in the Server Shell which will give you a nice interactive chooser for the client you want to connect to. After you choose a client you drop in an interactive shell on the client system.
 
