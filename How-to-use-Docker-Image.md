@@ -36,21 +36,35 @@ sudo docker build . -t torat
 ```
 
 4. Run the container 
-- will drop directly into ToRat Server shell
+- will drop directly into the ToRat Server shell
 - the -v flag copies the compiled binaries to the host file system 
 - to connect a machine to the server shell just run one of the client binaries on another system
 ```
 sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 ```
 
+5. Run Client
+In another shell run the client.
+```
+chmod $USER dist/ -R
+cd dist/client/
+./client_linux
+```
+
+6. See the client connect
+In your Server shell you should now see something like `[+] New Client H9H2FHFuvUs9Jz8U connected!`
+You can now select this client by running `select` in the Server Shell which will give you a nice interactive chooser for the client you want to connect to. After you choose a client you drop in an interactive shell on the client system.
+
+
+### Notes
 Contents of `ToRat/dist` after docker run 
 ```
 $ find ./dist
 ./dist/
 ./dist/dist
 ./dist/dist/client
-./dist/dist/client/ToRat_client_linux                   # linux client binary
-./dist/dist/client/ToRat_client-windows-4.0-amd64.exe   # windows client binary
+./dist/dist/client/client_linux                   # linux client binary
+./dist/dist/client/client-windows-4.0-amd64.exe   # windows client binary
 ./dist/dist/server
 ./dist/dist/server/key.pem                              # tls private-key
 ./dist/dist/server/banner.txt                           # banner
