@@ -1,3 +1,4 @@
+# Deprecated 
 **On Linux.**
 
 You need to have go, git and tor installed
