@@ -62,7 +62,7 @@ $ find ./dist
 ./dist/dist
 ./dist/dist/client
 ./dist/dist/client/client_linux                   # linux client binary
-./dist/dist/client/client-windows-4.0-amd64.exe   # windows client binary
+./dist/dist/client/client_windows.exe             # windows client binary
 ./dist/dist/server
 ./dist/dist/server/key.pem                              # tls private-key
 ./dist/dist/server/banner.txt                           # banner
