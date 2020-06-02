@@ -43,8 +43,8 @@ sudo docker run -it -v "$(pwd)"/dist:/dist_ext torat
 
 5. In another shell run the client.
 ```
-chmod $USER dist/ -R
-cd dist/client/
+sudo chown $USER dist/ -R
+cd dist/dist/client/
 ./client_linux
 ```
 
